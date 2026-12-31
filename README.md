@@ -1,3 +1,3 @@
 # crypto-research-
-Base check, 27 december 2026 latest release: reth upgrade
-my view. Team is still working on it.
+Bitcoi check: 31 december 2026 latest release: bitcoin core 32.2 (29 December 2026)
+my view. project is active
